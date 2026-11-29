@@ -90,6 +90,25 @@ button { font: inherit; }
 .article ol, .article ul { padding-inline-start: 1.4em; }
 .article li + li { margin-top: 7px; }
 .article a:not(.button), .sidebar a { color: #254e40; text-underline-offset: .2em; }
+.wow-realm-banner {
+  position: relative; isolation: isolate; overflow: hidden;
+  display: grid; align-content: center; min-height: 220px;
+  margin-block: 38px; padding: clamp(24px, 4vw, 40px);
+  border: 1px solid #315461; border-top: 3px solid var(--gold); border-radius: 6px;
+  background: #102832; color: #fff8e9;
+}
+.wow-realm-banner::before {
+  content: ""; position: absolute; inset: 0 0 0 auto; z-index: -1; width: 61%;
+  background: linear-gradient(90deg, #102832, #10283242 53%, #10283215), url("wow.png") center / cover no-repeat;
+}
+.wow-realm-content { max-width: 28rem; }
+.article .wow-realm-banner h2 { margin-bottom: 8px; font-size: clamp(1.55rem, 3vw, 2.25rem); }
+.wow-realm-banner p { max-width: 23rem; color: #e0e9e5; }
+.wow-realm-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 16px; margin-top: 18px; }
+.wow-realm-cta { background: var(--gold); border-color: var(--gold); color: #152c25; }
+.wow-realm-cta:hover { background: #f4d69c; border-color: #f4d69c; }
+.wow-realm-cta:focus-visible { outline-color: #fff8e9; }
+.wow-realm-domain { color: #d4e3e5; font: .85rem ui-monospace, Consolas, monospace; }
 .download-list { display: grid; gap: 9px; margin-block: 12px; }
 .download { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 12px 14px; background: var(--paper); border: 1px solid var(--line); border-radius: 5px; }
 .download strong { display: block; }
@@ -139,6 +158,11 @@ code, .qq-number { font-family: ui-monospace, "Cascadia Mono", Consolas, monospa
   .section-heading p { margin-top: 5px; }
   .module-grid, .article-layout { grid-template-columns: minmax(0, 1fr); }
   .article-head { padding-block: 27px; }
+  .wow-realm-banner { margin-block: 30px; padding-block-start: 118px; }
+  .wow-realm-banner::before {
+    inset: 0 0 auto; width: 100%; height: 160px;
+    background: linear-gradient(180deg, #1028321a, #10283200 36%, #102832 98%), url("wow.png") center 42% / cover no-repeat;
+  }
   .sidebar:has(.copy) { grid-row: 1; }
   .sidebar:not(:has(.copy)) { display: none; }
   .article-layout { gap: 24px; padding-block: 25px 38px; }
