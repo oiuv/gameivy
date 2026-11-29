@@ -5,7 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="使用 AI 阅读源码与文档，辅助游戏服务器编译、部署、启动和运维排错。">
   <title>AI指南 · GameIvy</title>
-  <link rel="stylesheet" href="/gameivy.css">
+  <link rel="preload" as="image" href="./images/ai-hero.jpg">
+  <link rel="stylesheet" href="./gameivy.css?v=4e78631a4442">
 </head>
 <body>
   <a class="skip" href="#main">跳至主要内容</a>
@@ -21,14 +22,18 @@
     </div>
   </header>
   <main id="main">
-    <div class="article-head">
+    <div class="article-head game-hero ai-hero">
       <div class="wrap">
         <nav class="breadcrumbs" aria-label="当前位置"><a href="/">首页</a><span aria-hidden="true">/</span><span aria-current="page">AI指南</span></nav>
         <h1>AI指南</h1>
         <p>所有游戏服务器的部署和运维问题，都推荐使用 AI 辅助。拥有终端和目标环境所需权限的 AI 助手可以阅读项目源码与文档，自动编译、部署和启动服务，并检查运行结果。</p>
+        <div class="actions">
+          <a class="button" href="#compile">编译与排错 <span aria-hidden="true">↓</span></a>
+          <a class="button secondary" href="#deploy">部署并启动 <span aria-hidden="true">↓</span></a>
+        </div>
       </div>
     </div>
-    <div class="wrap article-layout">
+    <div class="wrap article-layout ai-layout">
       <article class="article">
         <section id="prepare">
           <h2>1. 提供可复现的上下文</h2>

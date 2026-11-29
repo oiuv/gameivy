@@ -4,6 +4,12 @@
 
 网站使用 HTML、CSS 和原生 JavaScript，无需数据库、后端服务或构建步骤。
 
+## 目录结构
+
+- 根目录存放 HTML 页面、共享的 `gameivy.css` 和 `gameivy.js`，以及浏览器默认请求的 `favicon.ico`。
+- `images/` 存放封面、横幅和游戏卡片配图。
+- `downloads/` 存放下载包，由 OSS 提供下载，本地目录由 Git 忽略。
+
 ## 本地预览
 
 在项目根目录启动任意静态 HTTP 服务器。例如，已安装 Python 3 时运行：
@@ -26,7 +32,7 @@ python -m http.server 8000 --bind 127.0.0.1
 | 错误页 | `404.html`，HTTP 404 |
 | 下载对象前缀 | `downloads/` |
 
-部署时只上传本次变更的站点页面和资源。页面包括 `index.html`、`404.html`、`about.html`、`ai.html`、`wow.html`、`1000y.html`、`crossgate.html`、`minecraft.html` 和 `mud.html`。静态资源包括 `gameivy.css`、`gameivy.js`、`favicon.ico`、首页横幅 `gameivy-valley.jpg`，以及卡片配图 `wow.png`、`1000y.png`、`crossgate.png`、`minecraft.png`、`mud-card.jpg` 和 `about-card.jpg`。下载包按需单独上传到 `downloads/` 前缀，并通过 `gameivy.com` 提供下载。
+部署时逐个上传本次变更的文件，OSS 对象名使用同一相对路径。先上传并验证图片等依赖，再上传样式和引用它们的页面。下载包按需单独上传到 `downloads/` 前缀。
 
 `README.md`、`AGENTS.md`、`.gitignore`、`.git/` 和其他 Git 配置仅用于仓库管理。部署采用逐文件上传，**不要同步整个项目目录到 OSS**。
 
