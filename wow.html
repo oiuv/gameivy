@@ -6,7 +6,7 @@
   <meta name="description" content="魔兽世界暴雪中国官网、GameIvy 开源服、客户端下载、服务端部署资料与玩家 QQ 群。">
   <title>魔兽世界 · GameIvy</title>
   <link rel="preload" as="image" href="./images/wow-citadel.jpg">
-  <link rel="stylesheet" href="./gameivy.css?v=4e78631a4442">
+  <link rel="stylesheet" href="./gameivy.css?v=5c2c2899e713">
   <script src="./gameivy.js" defer></script>
 </head>
 <body>
@@ -40,45 +40,27 @@
       <article class="article">
         <section id="play">
           <h2>玩 GameIvy 开源服</h2>
-          <p class="note"><strong>来这里玩游戏，只需对应版本的客户端和补丁，不用下载服务端。</strong>先在 <a href="https://wow.gameivy.com/" target="_blank" rel="noopener">GameIvy 开源服 <span aria-hidden="true">↗</span></a> 确认要玩的版本。已有对应构建号的简体中文客户端，只下载同版本补丁即可。</p>
-          <section class="client-version" aria-labelledby="client-335">
-            <h3 id="client-335" class="wow-version-heading wow-version-wrath">3.3.5a · 巫妖王之怒</h3>
-            <div class="download-list">
-              <div class="download">
-                <div><strong>巫妖王之怒 · 简体中文完整客户端</strong><small>构建号 12340 · ZIP · 约 16.5 GiB</small></div>
-                <a href="./downloads/World-of-Warcraft-3.3.5.12340-zhCN.zip" aria-label="下载 3.3.5a 简体中文完整客户端">下载客户端</a>
-              </div>
-              <div class="download">
-                <div><strong>GameIvy 运营服客户端补丁</strong><small>适用于 3.3.5a（12340）简体中文客户端 · ZIP · 约 3.4 MiB</small></div>
-                <a href="./downloads/WoW_Client_v3.3.5.12340.zip" aria-label="下载 GameIvy 3.3.5a 运营服补丁">下载补丁</a>
-              </div>
-            </div>
-            <p>把补丁解压到已安装的 3.3.5a（12340）简体中文客户端目录，覆盖同名文件，然后在客户端目录运行 <code>魔兽世界.bat</code> 启动游戏。</p>
-            <h4 id="addons-335">客户端插件（可选）</h4>
-            <div class="download-list">
-              <div class="download">
-                <div><strong>多玩魔盒</strong><small>RAR · 约 11.8 MiB</small></div>
-                <a href="./downloads/%E5%A4%9A%E7%8E%A9%E9%AD%94%E7%9B%923.3.5.rar" aria-label="下载 3.3.5a 多玩魔盒">下载插件</a>
-              </div>
-              <div class="download">
-                <div><strong>大脚插件</strong><small>RAR · 约 24.3 MiB</small></div>
-                <a href="./downloads/%E5%A4%A7%E8%84%9A%E6%8F%92%E4%BB%B63.3.5.rar" aria-label="下载 3.3.5a 大脚插件">下载插件</a>
-              </div>
-            </div>
-          </section>
+          <p class="note"><strong>当前正式运营的是 5.4.8 熊猫人之谜。游玩只需准备该版本的简体中文客户端和 GameIvy 补丁。</strong>已有 5.4.8（18414）简体中文客户端的玩家可直接下载补丁。<a href="https://wow.gameivy.com/" target="_blank" rel="noopener">账号注册 <span aria-hidden="true">↗</span></a></p>
           <section class="client-version" aria-labelledby="client-548">
             <h3 id="client-548" class="wow-version-heading wow-version-pandaria">5.4.8 · 熊猫人之谜</h3>
             <div class="download-list">
               <div class="download">
-                <div><strong>熊猫人之谜 · 简体中文完整客户端</strong><small>构建号 18414 · ZIP · 约 23.4 GiB</small></div>
-                <a href="./downloads/World-of-Warcraft-5.4.8.18414-zhCN.zip" aria-label="下载 5.4.8 简体中文完整客户端">下载客户端</a>
+                <div><strong>熊猫人之谜 · 简体中文完整客户端</strong><small>构建号 18414 · 从暴雪官方分发服务器下载</small></div>
+                <a href="./downloads/WoWClientRebuilder.zip" aria-label="下载 Rebuilder · WoWClientRebuilder.zip">下载 Rebuilder</a>
               </div>
               <div class="download">
                 <div><strong>GameIvy 运营服客户端补丁</strong><small>适用于 5.4.8（18414）客户端 · ZIP · 约 13.9 MiB</small></div>
                 <a href="./downloads/WoW_Client_v5.4.8.18414.zip" aria-label="下载 GameIvy 5.4.8 运营服补丁">下载补丁</a>
               </div>
             </div>
-            <p>游玩 GameIvy 运营服时，将补丁解压到 5.4.8（18414）客户端根目录，覆盖同名文件，再运行 <code>Launcher.cmd</code> 启动游戏。</p>
+            <h4>下载器使用步骤</h4>
+            <p>解压 <code>WoWClientRebuilder.zip</code> 并运行 <code>wowrebuild.exe</code>，按顺序选择以下选项。</p>
+            <ol>
+              <li>输入 <code>1</code>，选择下载完整客户端。</li>
+              <li>输入 <code>2</code>，选择 5.4.8（18414）。</li>
+              <li>输入 <code>14</code>，选择 <code>zhCN</code> 简体中文版。</li>
+            </ol>
+            <p>按提示选择保存目录。下载完成后，将 GameIvy 补丁解压到 5.4.8（18414）客户端根目录，覆盖同名文件，再运行 <code>Launcher.cmd</code> 启动游戏。</p>
             <h4 id="addons-548">客户端插件（可选）</h4>
             <div class="download-list">
               <div class="download">
@@ -88,6 +70,31 @@
               <div class="download">
                 <div><strong>大脚插件</strong><small>RAR · 约 28.9 MiB</small></div>
                 <a href="./downloads/%E5%A4%A7%E8%84%9A%E6%8F%92%E4%BB%B65.4.8.rar" aria-label="下载 5.4.8 大脚插件">下载插件</a>
+              </div>
+            </div>
+          </section>
+          <section class="client-version" aria-labelledby="client-335">
+            <h3 id="client-335" class="wow-version-heading wow-version-wrath">3.3.5a · 巫妖王之怒</h3>
+            <div class="download-list">
+              <div class="download">
+                <div><strong>巫妖王之怒 · 简体中文完整客户端</strong><small>版本 3.3.5a（12340） · ZIP · 约 16.5 GiB</small></div>
+                <strong class="download-status">停服维护</strong>
+              </div>
+              <div class="download">
+                <div><strong>GameIvy 运营服客户端补丁</strong><small>适用于 3.3.5a（12340）简体中文客户端 · ZIP · 约 3.4 MiB</small></div>
+                <a href="./downloads/WoW_Client_v3.3.5.12340.zip" aria-label="下载 GameIvy 3.3.5a 运营服补丁">下载补丁</a>
+              </div>
+            </div>
+            <p>恢复运营后，把补丁解压到已安装的 3.3.5a（12340）简体中文客户端目录，覆盖同名文件，然后在客户端目录运行 <code>魔兽世界.bat</code> 启动游戏。</p>
+            <h4 id="addons-335">客户端插件（可选）</h4>
+            <div class="download-list">
+              <div class="download">
+                <div><strong>多玩魔盒</strong><small>RAR · 约 11.8 MiB</small></div>
+                <a href="./downloads/%E5%A4%9A%E7%8E%A9%E9%AD%94%E7%9B%923.3.5.rar" aria-label="下载 3.3.5a 多玩魔盒">下载插件</a>
+              </div>
+              <div class="download">
+                <div><strong>大脚插件</strong><small>RAR · 约 24.3 MiB</small></div>
+                <a href="./downloads/%E5%A4%A7%E8%84%9A%E6%8F%92%E4%BB%B63.3.5.rar" aria-label="下载 3.3.5a 大脚插件">下载插件</a>
               </div>
             </div>
           </section>
