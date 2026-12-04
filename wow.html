@@ -132,7 +132,7 @@
           </section>
           <section id="playerbots">
             <h3>单机部署与玩家机器人</h3>
-            <p>用玩家机器人组队或体验单机玩法时，可以按客户端版本选择以下项目。</p>
+            <p>按客户端版本和用途选择项目，可用于单机游玩、与机器人组队或测试任务流程。</p>
             <ul>
               <li><strong>3.3.5a AzerothCore Playerbots</strong>。按项目说明编译服务端，可下载与核心匹配的<a href="#server-data-335">预提取 enUS Data</a>。</li>
               <li><strong>5.4.8 LoA-Pandaria-Playerbots</strong>。直接使用项目提供的服务端发布包，再用随包工具从 5.4.8（18414）enUS 客户端<a href="#playerbots-548-setup">提取 Data</a>。</li>
@@ -143,8 +143,12 @@
                 <a href="https://github.com/mod-playerbots/azerothcore-wotlk" aria-label="查看 3.3.5 AzerothCore Playerbots 项目" target="_blank" rel="noopener">查看项目 <span aria-hidden="true">↗</span></a>
               </div>
               <div class="download">
-                <div><strong>5.4.8 熊猫人之谜 · LoA-Pandaria-Playerbots</strong><small>已集成玩家机器人模块，项目提供服务端发布包。</small></div>
+                <div><strong>5.4.8 熊猫人之谜 · LoA-Pandaria-Playerbots</strong><small>支持与机器人组队打副本和参加战场，提供服务端和数据库发布包。</small></div>
                 <a href="https://github.com/1LineAtaTime/LoA-Pandaria-Playerbots" aria-label="查看 5.4.8 LoA-Pandaria-Playerbots 项目" target="_blank" rel="noopener">查看项目 <span aria-hidden="true">↗</span></a>
+              </div>
+              <div class="download">
+                <div><strong>5.4.8 熊猫人之谜 · Legends-of-Azeroth-Pandaria-5.4.8</strong><small>支持随机机器人自主做任务和升级，提供任务流程测试工具。</small></div>
+                <a href="https://github.com/quietpatcher/Legends-of-Azeroth-Pandaria-5.4.8" aria-label="查看 Legends-of-Azeroth-Pandaria-5.4.8 源码" target="_blank" rel="noopener">查看源码 <span aria-hidden="true">↗</span></a>
               </div>
             </div>
           </section>
@@ -162,7 +166,7 @@
               </div>
             </div>
             <p>部署 AzerothCore 时，可下载与核心匹配的 enUS 预提取 Data，解压到服务端的 <code>Data</code> 目录，并在 <code>worldserver.conf</code> 中将 <code>DataDir</code> 指向该目录。玩家仍可用同构建号的简体中文客户端登录。自行提取时，用来提取的客户端安装目录需要包含对应语言的资源。</p>
-            <h4 id="playerbots-548-setup">5.4.8 安装与 Data 提取</h4>
+            <h4 id="playerbots-548-setup">5.4.8 LoA-Pandaria-Playerbots 安装与 Data 提取</h4>
             <div class="download-list">
               <div class="download">
                 <div><strong>LoA-Pandaria-Playerbots 服务端发布包</strong><small>选择对应平台的服务端程序，并下载同版本的数据库包。</small></div>
