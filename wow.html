@@ -53,14 +53,25 @@
                 <a href="./downloads/WoW_Client_v5.4.8.18414.zip" aria-label="下载 GameIvy 5.4.8 运营服补丁">下载补丁</a>
               </div>
             </div>
-            <h4>下载器使用步骤</h4>
+            <h4>首选方案 · 下载简体中文完整客户端</h4>
             <p>解压 <code>WoWClientRebuilder.zip</code> 并运行 <code>wowrebuild.exe</code>，按顺序选择以下选项。</p>
             <ol>
               <li>输入 <code>1</code>，选择下载完整客户端。</li>
               <li>输入 <code>2</code>，选择 5.4.8（18414）。</li>
               <li>输入 <code>14</code>，选择 <code>zhCN</code> 简体中文版。</li>
+              <li>输入 <code>1</code>，选择 EU 下载线路。</li>
             </ol>
-            <p>按提示选择保存目录。下载完成后，将 GameIvy 补丁解压到 5.4.8（18414）客户端根目录，覆盖同名文件，再运行 <code>Launcher.cmd</code> 启动游戏。</p>
+            <p>按提示选择保存目录，下载完成后按下方步骤安装 GameIvy 补丁。</p>
+            <h4 id="client-548-alternative">备用方案 · 下载英文完整客户端，再补中文资源</h4>
+            <p>如果用 Rebuilder 下载完整客户端时经常中断，可先下载支持断点续传的第三方英文完整包。</p>
+            <ol>
+              <li>打开 <a href="https://www.divinetop.com/blog/wow-mop-5-4-8-client-download" target="_blank" rel="noopener">DivineTop 第三方下载页 <span aria-hidden="true">↗</span></a>，在 <strong>Full Clients</strong> 下选择 <strong>MoP 5.4.8 Full Client（Windows）</strong>，下载并解压。</li>
+              <li>运行 <code>wowrebuild.exe</code>，依次输入 <code>3</code>（仅下载语言资源）→ <code>2</code>（5.4.8，构建号 18414）→ <code>14</code>（<code>zhCN</code> 简体中文）→ <code>1</code>（EU 下载线路）。</li>
+              <li>保存目录选已解压的英文客户端根目录（包含 <code>Wow.exe</code> 和 <code>Data</code> 的文件夹）。中文资源下载完成后，按下方步骤安装 GameIvy 补丁。</li>
+            </ol>
+            <h4>安装 GameIvy 补丁并启动</h4>
+            <p>将 GameIvy 补丁解压到 5.4.8（18414）客户端根目录，覆盖同名文件，再运行 <code>Launcher.cmd</code> 启动游戏。</p>
+            <p>如果游戏仍显示英文，退出游戏，在客户端的 <code>WTF/Config.wtf</code> 中将语言设为 <code>SET locale "zhCN"</code>，再重新启动。</p>
             <h4 id="addons-548">客户端插件（可选）</h4>
             <div class="download-list">
               <div class="download">
